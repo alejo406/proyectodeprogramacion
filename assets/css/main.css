@@ -84,3 +84,12 @@ h2{
 .text-teal{
     color:var(--teal);
 }
+/*servicios*/
+.servicios{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 20px;
+}
+.center{
+    text-align: center;
+}
